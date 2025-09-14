@@ -1,0 +1,5 @@
+{
+  "name": "PDF Merger Pro",
+  "description": "A user-friendly web application to upload, reorder, and merge multiple PDF files into a single document with ease. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
